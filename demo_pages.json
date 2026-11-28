@@ -1,0 +1,22 @@
+[
+  {
+    "success": true,
+    "data": {
+      "items": [
+        {"id": 105, "type": "comment", "status": "queued", "targetSubreddit": "example", "createdAt": "2026-11-20T12:00:00Z"},
+        {"id": 104, "type": "post", "status": "completed", "targetSubreddit": "example", "createdAt": "2026-11-19T10:00:00Z", "redditUrl": "https://www.reddit.com/r/example/comments/example1"}
+      ],
+      "pagination": {"page": 1, "pageSize": 2, "total": 4, "totalPages": 2, "hasNextPage": true}
+    }
+  },
+  {
+    "success": true,
+    "data": {
+      "items": [
+        {"id": 103, "type": "comment", "status": "failed", "targetSubreddit": "example", "createdAt": "2026-11-18T07:00:00Z"},
+        {"id": 102, "type": "vote", "status": "completed", "targetSubreddit": "example", "createdAt": "2026-11-17T06:00:00Z"}
+      ],
+      "pagination": {"page": 2, "pageSize": 2, "total": 4, "totalPages": 2, "hasNextPage": false}
+    }
+  }
+]
